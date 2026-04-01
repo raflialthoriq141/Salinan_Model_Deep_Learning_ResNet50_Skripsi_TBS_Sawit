@@ -1,0 +1,1 @@
+# Salinan_Model_Deep_Learning_ResNet50_Skripsi_TBS_Sawit
